@@ -35,3 +35,6 @@
 3. {Campo 3}
 
 ### REGRAS DE NEGÓCIO
+1. {Regra 1}
+2. {Regra 2}
+3. {Regra 3}
