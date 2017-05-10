@@ -1,3 +1,3 @@
 # Cadastros
 
-## [Cadastrar Turma](Cadastrar Turma)
+## [Cadastrar Turma](Cadastrar-Turma)
