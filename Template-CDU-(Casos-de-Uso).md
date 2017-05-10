@@ -1,6 +1,3 @@
-### NOME
-{Nome do caso de uso}
-
 ### DESCRIÇÃO
 {Descrição de caso de uso}
 
