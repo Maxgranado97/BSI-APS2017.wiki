@@ -59,3 +59,15 @@
 27. [Receber Mensalidades em Atraso](Receber-Mensalidades-em-Atraso)
 
 28. [Consultar Extrato Financeiro de Mensalidades](Consultar-Extrato-Financeiro-de-Mensalidades)
+
+## Relatórios
+
+29. [Imprimir Relatório de Consolidação Bancária](Imprimir-Relatório-de-Consolidação-Bancária)
+
+30. [Imprimir Ficha Acadêmica](Imprimir-Ficha-Acadêmica)
+
+31. [Imprimir Ficha Financeira](Imprimir-Ficha-Financeira)
+
+32. [Imprimir Relação de Alunos Por Turma](Imprimir-Relação-de-Alunos-Por-Turma)
+
+33. [Imprimir Extrato Financeiro das Mensalidades](Imprimir-Extrato-Financeiro-das-Mensalidades)
