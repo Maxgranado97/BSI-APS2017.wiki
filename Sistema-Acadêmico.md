@@ -1,10 +1,10 @@
 ## Cadastros
-[Cadastrar Alunos](Cadastrar-Alunos)
+01. [Cadastrar Alunos](Cadastrar-Alunos)
 
-[Cadastrar Disciplinas](Cadastrar-Disciplinas)
+02. [Cadastrar Disciplinas](Cadastrar-Disciplinas)
 
-[Cadastrar Turmas](https://github.com/Maxgranado97/BSI-APS2017/wiki/Cadastrar-Turma)
+03. [Cadastrar Turmas](https://github.com/Maxgranado97/BSI-APS2017/wiki/Cadastrar-Turma)
 
-[Cadastrar Professores](Cadastrar-Professores)
+04. [Cadastrar Professores](Cadastrar-Professores)
 
-[Cadastrar Responsáveis Acadêmicos](Cadastrar-Responsáveis-Acadêmicos)
+05. [Cadastrar Responsáveis Acadêmicos](Cadastrar-Responsáveis-Acadêmicos)
