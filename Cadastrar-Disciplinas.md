@@ -1,41 +1,37 @@
 DESCRIÇÃO
 
-{Descrição de caso de uso}
+ Efetuar cadastro de disciplinas no sistema
 
 ATORES
 
-{Ator 1}
-{Ator 1}
+1. Secretária
+
 PRÉ-CONDIÇÕES
 
-{Pré-condição 1}
-{Pré-condição 2}
 FLUXO PRINCIPAL
 
-{Passo 1}
-{Passo 2}
-{Passo 3}
+1. Acessar o Link "Cadastro de Disciplinas"
+2. Sistema mostra consulta de disciplinas já cadastradas
+3. Usuário clica no botão "Cadastrar nova"
+4. Sistema abre tela de cadastro (Conforme protótipo)
+5. Usuário preenche as informações
+6. Usuário clica no botão "Salvar"
+7. Valida as regras de negócio
+8. Sistema exibe mensagem "Informação salva com sucesso"
+
 FLUXOS ALTERNATIVOS
 
-Alternativa ao passo 1 - {Passo 1}
+## Alternativa ao passo 7
+1. Usuário não preenche nome da disciplina
+2. Sistema valida RN1
+3. Sistema exibe mensagem "Nome da disciplina não pode estar em branco"
 
-{Passo 1}
-{Passo 2}
-{Passo 3}
-Alternativa ao passo 2 - {Passo 2}
-
-{Passo 1}
-{Passo 2}
-{Passo 3}
 ESTRUTURAS DE DADOS
 
-{Entidade 1}
+**Disciplina**
 
-{Campo 1}
-{Campo 2}
-{Campo 3}
+1. Nome
+
 REGRAS DE NEGÓCIO
 
-{Regra 1}
-{Regra 2}
-{Regra 3}
+RN1 - Nome da disciplina não pode estar em branco
