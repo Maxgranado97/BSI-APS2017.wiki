@@ -1,6 +1,6 @@
 DESCRIÇÃO
 
-{Efetuar cadastro de turmas no sistema}
+ Efetuar cadastro de turmas no sistema
 
 ATORES
 
@@ -19,7 +19,7 @@ FLUXO PRINCIPAL
 4. Sistema abre tela de cadastro (Conforme protótipo)
 5. Usuário preenche as informações
 6. Usuário clica no botão "Salvar"
-7. Valida as regras de negócio (RN1, RN2)
+7. Valida as regras de negócio
 8. Sistema exibe mensagem "Informação salva com sucesso"
 
 FLUXOS ALTERNATIVOS
@@ -33,12 +33,12 @@ ESTRUTURAS DE DADOS
 
 **Turma**
 
-Nome}
-{Ano}
-{Sala}
-{Disciplina}
-[Curso](Cadastrar-Curso)
+1. Nome
+2. Ano
+3. Sala
+4. [Disciplina](Cadastrar-Disciplina)
+5. [Curso](Cadastrar-Curso)
+
 ##REGRAS DE NEGÓCIO
-Regra 1
-{Regra 2}
-{Regra 3}
+
+RN1 - Nome da turma não pode estar em branco
