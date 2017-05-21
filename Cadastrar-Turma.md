@@ -14,8 +14,8 @@ ATORES
 FLUXO PRINCIPAL
 
 1. Acessar o Link "Cadastro de Turmas"
-2. Sistema mostra consulta de turmas já cadastradas (Nome, ano, curso disciplina)
-3. Usuário clica no botão "Cadastrar"
+2. Sistema mostra consulta de turmas já cadastradas (Nome, ano, curso, disciplina)
+3. Usuário clica no botão "Cadastrar novo"
 4. Sistema abre tela de cadastro (Conforme protótipo)
 5. Usuário preenche as informações
 6. Usuário clica no botão "Salvar"
