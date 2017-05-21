@@ -27,15 +27,8 @@ FLUXOS ALTERNATIVOS
 ## Alternativa ao passo 7
 1. Usuário não preenche nome da turma
 2. Sistema valida RN1
-3. Sistema exibe mensagem "Nome da turma deve ter 5 caracteres"
-{Passo 1}
-{Passo 2}
-{Passo 3}
-Alternativa ao passo 2 - {Passo 2}
+3. Sistema exibe mensagem "Nome da turma não pode estar em branco"
 
-{Passo 1}
-{Passo 2}
-{Passo 3}
 ESTRUTURAS DE DADOS
 
 **Turma**
