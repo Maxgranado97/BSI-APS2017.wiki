@@ -1,41 +1,49 @@
 DESCRIÇÃO
 
-{Descrição de caso de uso}
+Efetuar cadastro de Responsáveis acadêmicos no sistema
 
 ATORES
 
-{Ator 1}
-{Ator 1}
+1. Secretária
+
 PRÉ-CONDIÇÕES
 
-{Pré-condição 1}
-{Pré-condição 2}
+Ter executado o CDU [Cadastrar Alunos](Cadastrar-Alunos)
+
 FLUXO PRINCIPAL
 
-{Passo 1}
-{Passo 2}
-{Passo 3}
+1. Acessar o Link "Cadastro de Responsáveis Acadêmicos"
+2. Sistema mostra consulta de responsáveis já cadastrados (nome, CPF, Aluno), onde a visualização pode ser filtrada.
+3. Usuário clica no botão "Cadastrar novo"
+4. Sistema abre tela de cadastro (Conforme protótipo)
+5. Usuário preenche as informações
+6. Usuário clica no botão "Salvar"
+7. Valida as regras de negócio
+8. Sistema exibe mensagem "Informação salva com sucesso"
+
 FLUXOS ALTERNATIVOS
 
-Alternativa ao passo 1 - {Passo 1}
+Alternativa ao passo 7
 
-{Passo 1}
-{Passo 2}
-{Passo 3}
-Alternativa ao passo 2 - {Passo 2}
+1. Usuário não preenche o nome do responsável
+2. Valida RN1
+3. Sistema exibe mensagem "Nome do responsável não pode estar em branco"
+4. Usuário preenche incorretamente o CPF
+5. Valida RN2
+6. Sistema exibe mensagem "CPF Inválido"
 
-{Passo 1}
-{Passo 2}
-{Passo 3}
 ESTRUTURAS DE DADOS
 
 {Entidade 1}
 
-{Campo 1}
-{Campo 2}
-{Campo 3}
+1. Nome
+2. CPF
+3. Data de nascimento
+4. Endereço
+5. Aluno
+
 REGRAS DE NEGÓCIO
 
-{Regra 1}
-{Regra 2}
-{Regra 3}
+RN1 - Nome do responsável é obrigatório
+RN2 - CPF do responsável deve conter somente números e deve conter 11 caracteres
+RN3 - Data de nascimento não pode ser maior que a data atual
