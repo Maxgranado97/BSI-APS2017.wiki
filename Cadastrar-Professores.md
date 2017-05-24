@@ -8,7 +8,6 @@ ATORES
 
 PRÉ-CONDIÇÕES
 
-1. Ter executado CDU [Cadastrar Curso](Cadastrar-Curso)
 2. Ter executado CDU [Cadastrar Disciplina](Cadastrar-Disciplina)
 
 FLUXO PRINCIPAL
@@ -40,12 +39,6 @@ FLUXOS ALTERNATIVOS
 14. Sistema valida RN6
 15. Sistema exibe mensagem "O campo disciplina é obrigatório"
 16. Usuário não seleciona o curso
-17. Sistema valida RN7
-18. Sistema exibe mensagem "O campo curso é obrigatório"
-19. Usuário não preenche o salário
-20. Sistema valida RN8
-21. Sistema exibe mensagem "O campo salário é obrigatório"
-
 
 ESTRUTURAS DE DADOS
 
@@ -56,8 +49,6 @@ ESTRUTURAS DE DADOS
 3. CPF
 4. Data de nascimento
 5. [Disciplina](Cadastrar-Disciplina)
-6. [Curso](Cadastrar-Curso)
-7. Salário
 
 REGRAS DE NEGÓCIO
 
@@ -72,7 +63,3 @@ RN4 - O CPF deve conter somente números e deve ter exatamente 11 caracteres
 RN5 - A data de nascimento não pode ser maior que a data atual
 
 RN6 - O campo disciplina é obrigatório e pode ser mais de uma
-
-RN7 - O campo curso é obrigatório e pode ser mais de um
-
-RN8 - O campo salário é obrigatório
