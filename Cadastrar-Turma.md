@@ -8,14 +8,13 @@ ATORES
 
 ### PRÉ-CONDIÇÕES
 
-1. Ter executado CDU [Cadastrar Curso](Cadastrar-Curso)
-2. Ter executado CDU [Cadastrar Disciplina](Cadastrar-Disciplina)
+1. Ter aluno suficiente para fechar uma turma
 
 FLUXO PRINCIPAL
 
 1. Acessar o Link "Cadastro de Turmas"
-2. Sistema mostra consulta de turmas já cadastradas (Nome, ano, curso, disciplina)
-3. Usuário clica no botão "Cadastrar novo"
+2. Sistema mostra consulta de turmas já cadastradas (Nome, ano)
+3. Usuário clica no botão "Cadastrar nova"
 4. Sistema abre tela de cadastro (Conforme protótipo)
 5. Usuário preenche as informações
 6. Usuário clica no botão "Salvar"
@@ -36,8 +35,6 @@ ESTRUTURAS DE DADOS
 1. Nome
 2. Ano
 3. Sala
-4. [Disciplina](Cadastrar-Disciplina)
-5. [Curso](Cadastrar-Curso)
 
 ##REGRAS DE NEGÓCIO
 
