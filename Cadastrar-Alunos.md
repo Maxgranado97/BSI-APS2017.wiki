@@ -54,7 +54,11 @@ ESTRUTURAS DE DADOS
 REGRAS DE NEGÓCIO
 
 RN1 - Nome do aluno não pode estar em branco
+
 RN2 - CPF do aluno deve conter somente números e deve conter 11 caracteres
+
 RN3 - Data de nascimento não pode ser maior que a data atual
+
 RN4 - A matrícula é gerada automaticamente
+
 RN5 - O endereço não pode estar em branco
