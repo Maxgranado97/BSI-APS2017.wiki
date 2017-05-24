@@ -51,6 +51,9 @@ ESTRUTURAS DE DADOS
 REGRAS DE NEGÓCIO
 
 RN1 - Nome do responsável é obrigatório
+
 RN2 - CPF do responsável deve conter somente números e deve conter 11 caracteres
+
 RN3 - Data de nascimento não pode ser maior que a data atual
+
 RN4 - O endereço não pode estar em branco
