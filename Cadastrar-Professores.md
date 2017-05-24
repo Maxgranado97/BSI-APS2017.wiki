@@ -62,10 +62,17 @@ ESTRUTURAS DE DADOS
 REGRAS DE NEGÓCIO
 
 RN1 - Nome do professor não pode estar em branco
+
 RN2 - O campo disciplina é obrigatório
+
 RN3 - A matrícula é gerada automaticamente
+
 RN4 - O CPF deve conter somente números e deve ter exatamente 11 caracteres
+
 RN5 - A data de nascimento não pode ser maior que a data atual
+
 RN6 - O campo disciplina é obrigatório e pode ser mais de uma
+
 RN7 - O campo curso é obrigatório e pode ser mais de um
+
 RN8 - O campo salário é obrigatório
