@@ -31,10 +31,16 @@ Alternativa ao passo 7
 4. Usuário preenche incorretamente o CPF
 5. Valida RN2
 6. Sistema exibe mensagem "CPF Inválido"
+7. Usuário preenche incorretamente a data de nascimento
+8. Valida RN3
+9. Sistema exibe mensagem "Data inválida"
+10. Usuário não preenche o endereço
+11. Valida RN5
+12. Sistema exibe mensagem "Endereço não pode estar em branco"
 
 ESTRUTURAS DE DADOS
 
-{Entidade 1}
+{Responsável}
 
 1. Nome
 2. CPF
@@ -47,3 +53,4 @@ REGRAS DE NEGÓCIO
 RN1 - Nome do responsável é obrigatório
 RN2 - CPF do responsável deve conter somente números e deve conter 11 caracteres
 RN3 - Data de nascimento não pode ser maior que a data atual
+RN4 - O endereço não pode estar em branco
